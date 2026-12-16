@@ -1,0 +1,352 @@
+.proof-section {
+  width: 100%;
+  background-color: var(--surface-1, #FCFCFD);
+  color: #05164D;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.proof-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 64px 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  box-sizing: border-box;
+}
+
+/* Header Row Area */
+.proof-header-wrapper {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.proof-left-header {
+  width: 100%;
+  max-width: 661px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.proof-badge-span {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #2563EB;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.proof-main-title {
+  width: 100%;
+  max-width: 661px;
+  min-height: 110px;
+  opacity: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 46px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: var(--Navy, #05164D);
+}
+
+.proof-right-header {
+  width: 100%;
+  max-width: 415px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.proof-header-paragraph {
+  width: 100%;
+  max-width: 415px;
+  min-height: 87px;
+  opacity: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--text-body, #60646C);
+}
+
+/* 2 Case Studies Grid (1240 Fill x 746 Hug in Figma) */
+.proof-cards-grid {
+  width: 100%;
+  max-width: 1240px;
+  min-height: 746px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  margin: 0 auto;
+}
+
+.case-study-card {
+  width: 100%;
+  max-width: 600px;
+  min-height: 746px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid #E2E8F0;
+  padding: 40px;
+  gap: 30px;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.case-study-card.card-highlighted {
+  border: 1px solid #E2E8F0;
+  box-shadow: 0px 0px 23px 0px rgba(4, 0, 245, 0.11);
+}
+
+.case-study-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 8px 30px 0px rgba(4, 0, 245, 0.15);
+  border: 1px solid #2563EB;
+}
+
+/* Card Banner Image Wrapper (520 Fill x 261 in Figma) */
+.case-card-banner {
+  width: 100%;
+  max-width: 520px;
+  height: 261px;
+  border-radius: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.banner-1 {
+  background: var(--Azure-Light, #6AA0FF);
+}
+
+.banner-2 {
+  background: #00377B;
+}
+
+.phone-mockup {
+  position: absolute;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.2));
+  transition: transform 0.3s ease;
+}
+
+/* Card 1 Phone Mockups */
+.phone-left-1 {
+  width: 232px;
+  height: 473px;
+  top: -74.99px;
+  left: 28px;
+}
+
+.phone-right-1 {
+  width: 232px;
+  height: 473px;
+  top: -74.99px;
+  left: 260px;
+}
+
+/* Card 2 Phone Mockups */
+.phone-left-2 {
+  width: 226px;
+  height: 475px;
+  top: -74.99px;
+  left: 30px;
+}
+
+.phone-right-2 {
+  width: 226px;
+  height: 475px;
+  top: -74.99px;
+  left: 264px;
+}
+
+.case-study-card:hover .phone-mockup {
+  transform: translateY(-4px);
+}
+
+/* Card Body Content */
+.case-card-body {
+  width: 100%;
+  max-width: 520px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1;
+}
+
+.case-card-text-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.case-category-badge {
+  min-width: 140px;
+  min-height: 18px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 17%;
+  text-transform: uppercase;
+  color: var(--Azure, #2563EB);
+  display: inline-block;
+}
+
+.case-card-title {
+  width: 100%;
+  max-width: 520px;
+  min-height: 62px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  color: var(--Text-strong, #1C2024);
+}
+
+.case-card-desc {
+  width: 100%;
+  max-width: 527px;
+  min-height: 78px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--Text-body, #60646C);
+}
+
+/* Metrics Row (518 Hug x 76 Hug in Figma) */
+.case-metrics-row {
+  width: 100%;
+  max-width: 518px;
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  border-top: 1px solid #EDF2F7;
+  border-bottom: 1px solid #EDF2F7;
+  padding: 20px 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.metric-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.metric-value {
+  min-height: 30px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--Text-strong, #1C2024);
+  display: flex;
+  align-items: center;
+}
+
+.metric-label {
+  min-height: 36px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: var(--Text-muted, #80838D);
+  opacity: 0.9;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Read Case Study Link */
+.case-study-link {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  color: #2563EB;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap 0.2s ease;
+}
+
+.case-study-link:hover {
+  gap: 12px;
+}
+
+.link-arrow {
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.case-study-link:hover .link-arrow {
+  transform: translateX(3px);
+}
+
+/* Responsive */
+@media (max-width: 1280px) {
+  .proof-container {
+    padding: 80px 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .proof-container {
+    padding: 60px 24px;
+    gap: 40px;
+  }
+
+  .proof-header-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .proof-left-header,
+  .proof-right-header {
+    max-width: 100%;
+  }
+
+  .proof-main-title {
+    font-size: 32px;
+  }
+
+  .proof-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

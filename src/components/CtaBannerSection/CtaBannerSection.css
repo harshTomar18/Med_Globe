@@ -1,0 +1,403 @@
+.cta-banner-section {
+  width: 100%;
+  background: #020617;
+  color: #FFFFFF;
+  position: relative;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.cta-globe-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.cta-globe-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.65) 0%,
+    rgba(3, 14, 38, 0.52) 55%,
+    rgba(2, 6, 23, 0.78) 100%
+  );
+}
+
+.cta-banner-container {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 348px;
+  margin: 0 auto;
+  padding: 70px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+}
+
+/* Background CTA Graphic Overlay (CTA.png) */
+.cta-bg-image-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.cta-bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* Left Content Area (902 Fill x 145 Hug in Figma) */
+.cta-left-wrapper {
+  width: 100%;
+  max-width: 902px;
+  min-height: 145px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-headline {
+  width: 100%;
+  max-width: 655px;
+  min-height: 39px;
+  opacity: 1;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.cta-subtitle {
+  width: 100%;
+  max-width: 828px;
+  min-height: 26px;
+  opacity: 1;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--border-subtle, #D9D9E0);
+  margin: 0;
+}
+
+/* Buttons Row (274 Hug x 40 Hug in Figma) */
+.cta-buttons-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 40px;
+}
+
+.cta-btn-talk {
+  width: 123px;
+  height: 40px;
+  background: var(--Azure, #2563EB);
+  color: var(--White, #FFFFFF);
+  border: none;
+  border-radius: 100px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.cta-btn-talk:hover {
+  background-color: #1D4ED8;
+  transform: translateY(-1px);
+}
+
+.cta-btn-book {
+  height: 40px;
+  background-color: transparent;
+  color: var(--White, #FFFFFF);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 100px;
+  padding: 0 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+
+.cta-btn-book:hover {
+  border-color: #FFFFFF;
+  /* background-color: rgba(255, 255, 255, 0.08); */
+  background: var(--Azure, #2563EB);
+  transform: translateY(-1px);
+}
+
+.cta-arrow-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.cta-btn-talk:hover .cta-arrow-circle,
+.cta-btn-book:hover .cta-arrow-circle {
+  transform: translateX(3px);
+}
+
+/* Right Stats Cards Grid (328 Hug x 208 Fixed in Figma) */
+.cta-right-wrapper {
+  width: 328px;
+  max-width: 328px;
+  min-height: 208px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Radial Glow Overlay behind cards (Ellipse 34933.png, 271px x 271px, blur 100) */
+.cta-cards-glow-wrapper {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 271px;
+  height: 271px;
+  border-radius: 50%;
+  background: radial-gradient(50% 50% at 50% 50%, #1D5BC4 0%, rgba(29, 91, 196, 0) 100%);
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cta-cards-glow-img {
+  width: 271px;
+  height: 271px;
+  object-fit: contain;
+  opacity: 0.95;
+  filter: brightness(1.5) contrast(1.2);
+  display: block;
+  pointer-events: none;
+}
+
+.cta-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.cta-stat-card {
+  background: linear-gradient(135deg, #0A1E5C 0%, #0F328E 55%, #174ABF 100%);
+  border: 0.56px solid rgba(106, 160, 255, 0.45);
+  border-radius: 11.21px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  backdrop-filter: blur(2.5844786167144775px);
+  -webkit-backdrop-filter: blur(2.5844786167144775px);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.15), 0 8px 24px rgba(5, 22, 77, 0.35);
+}
+
+.card-projects,
+.card-time {
+  width: 160px;
+  height: 100px;
+  padding: 16px 20px;
+  gap: 3.92px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+.stat-number {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+}
+
+.card-projects .stat-number {
+  width: 103px;
+  min-height: 35px;
+}
+
+.card-time .stat-number {
+  width: 65px;
+  min-height: 35px;
+}
+
+.stat-label {
+  width: 120px;
+  min-height: 28px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 140%;
+  letter-spacing: 0px;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+}
+
+/* Bottom Rating Card (328 Fill x 101.54 Fill in Figma) */
+.card-rating-full {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 328px;
+  min-height: 101.54px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #07194F 0%, #0E2F84 55%, #1944AA 100%);
+  border: 0.56px solid rgba(106, 160, 255, 0.45);
+  border-radius: 11.21px;
+  backdrop-filter: blur(2.5844786167144775px);
+  -webkit-backdrop-filter: blur(2.5844786167144775px);
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.15), 0 8px 24px rgba(5, 22, 77, 0.35);
+  box-sizing: border-box;
+}
+
+.rating-badges-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 25.71px);
+  grid-template-rows: repeat(2, 23.78px);
+  gap: 4px;
+}
+
+.rating-badge-img {
+  width: 25.71px;
+  height: 23.78px;
+  border-radius: 3.21px;
+  border: 0.5px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.12);
+  object-fit: contain;
+  display: block;
+  box-sizing: border-box;
+}
+
+.rating-score-wrapper {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+.rating-score-row {
+  width: 107px;
+  min-height: 33px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.rating-score-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 119%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+}
+
+.rating-star {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 119%;
+  letter-spacing: 0%;
+  color: #6AA0FF;
+}
+
+.rating-score-label {
+  width: 110px;
+  min-height: 16px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 10px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--surface-3, #E8E8EC);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .cta-banner-container {
+    padding: 50px 24px;
+    flex-direction: column;
+    height: auto;
+    gap: 40px;
+  }
+
+  .cta-left-wrapper,
+  .cta-right-wrapper {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .cta-headline {
+    font-size: 30px;
+  }
+}

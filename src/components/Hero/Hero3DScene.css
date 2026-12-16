@@ -1,0 +1,47 @@
+.hero-3d-stage {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.hero-3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  outline: none;
+  filter: drop-shadow(0 28px 48px rgba(0, 8, 36, 0.55));
+}
+
+.hero-3d-ambient-glow {
+  position: absolute;
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.22) 0%,
+    rgba(37, 99, 235, 0.14) 45%,
+    rgba(1, 28, 113, 0) 75%
+  );
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(22px);
+}
+
+.hero-3d-stage canvas {
+  position: relative;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .hero-3d-stage {
+    max-width: 440px;
+  }
+}

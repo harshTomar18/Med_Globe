@@ -1,0 +1,240 @@
+.faq-section {
+  width: 100%;
+  background: #FFFFFF;
+  color: #05164D;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.faq-container {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 750px;
+  margin: 0 auto;
+  padding: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 70px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Background Left Shapes Graphic */
+.faq-bg-shapes {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.8;
+}
+
+.faq-shapes-img {
+  max-width: 320px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Left Header Column */
+.faq-left-column {
+  width: 100%;
+  max-width: 446px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
+  z-index: 2;
+}
+
+.faq-main-title {
+  width: 100%;
+  max-width: 400px;
+  min-height: 120px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 46px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #05164D;
+  margin-bottom: 24px;
+}
+
+.faq-title-blue {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 46px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #2563EB;
+}
+
+.faq-subtitle {
+  width: 100%;
+  max-width: 446px;
+  min-height: 116px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--text-body, #60646C);
+}
+
+/* Right Accordion Column (709 Fill x 587 Hug in Figma) */
+.faq-right-column {
+  width: 100%;
+  max-width: 709px;
+  min-height: 587px;
+  position: relative;
+  z-index: 2;
+}
+
+.faq-accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.faq-accordion-item {
+  width: 100%;
+  max-width: 709px;
+  background: #FFFFFF;
+  border: 1px solid var(--surface-2, #F0F0F3);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.faq-accordion-item.is-open {
+  background: var(--surface-2, #F0F0F3);
+  border: 1px solid var(--Azure-Light, #6AA0FF);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.06);
+}
+
+.faq-accordion-header {
+  width: 100%;
+  min-height: 53px;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.faq-question-text {
+  max-width: 649px;
+  min-height: 29px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--text-strong, #1C2024);
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: flex-end;
+}
+
+.faq-accordion-item.is-open .faq-question-text {
+  color: #2563EB;
+}
+
+.faq-chevron-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #80838D;
+  transition: color 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.faq-accordion-item.is-open .faq-chevron-icon {
+  color: #2563EB;
+}
+
+.faq-accordion-body {
+  padding: 0 20px 20px 20px;
+  border-top: 1px solid rgba(106, 160, 255, 0.2);
+}
+
+.faq-answer-text {
+  max-width: 649px;
+  min-height: 104px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--text-body, #60646C);
+  margin-top: 16px;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .faq-container {
+    padding: 60px 24px;
+    flex-direction: column;
+    gap: 40px;
+    min-height: auto;
+  }
+
+  .faq-left-column,
+  .faq-right-column {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .faq-main-title,
+  .faq-title-blue {
+    font-size: 32px;
+    min-height: auto;
+  }
+
+  .faq-subtitle {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .faq-container {
+    padding: 36px 16px;
+    gap: 24px;
+  }
+
+  .faq-main-title,
+  .faq-title-blue {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .faq-subtitle {
+    font-size: 15px;
+    line-height: 150%;
+  }
+
+  .faq-question-text {
+    font-size: 15px;
+    line-height: 140%;
+  }
+
+  .faq-accordion-header {
+    padding: 12px 16px;
+  }
+}

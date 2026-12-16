@@ -1,0 +1,218 @@
+.bottom-cta-section {
+  width: 100%;
+  background: #020617;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.bottom-cta-globe-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bottom-cta-globe-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.65) 0%,
+    rgba(3, 14, 38, 0.52) 55%,
+    rgba(2, 6, 23, 0.78) 100%
+  );
+}
+
+.bottom-cta-container {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 280px;
+  margin: 0 auto;
+  padding: 70px 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* Background CTA Overlay Graphic (CTA.png) */
+.bottom-bg-cta-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.bottom-cta-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* Centered Content Area */
+.bottom-cta-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+  width: 100%;
+}
+
+.bottom-cta-title {
+  width: 100%;
+  max-width: 830px;
+  min-height: 48px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.bottom-cta-subtitle {
+  width: 100%;
+  max-width: 932px;
+  min-height: 26px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--border-subtle, #D9D9E0);
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* CTA Buttons Row */
+.bottom-cta-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.btn-talk-us {
+  min-width: 123px;
+  height: 40px;
+  background: var(--Azure, #2563EB);
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  padding: 0 15px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn-talk-us:hover {
+  background: #1D4ED8;
+  transform: translateY(-2px);
+}
+
+.btn-book-call {
+  min-width: 123px;
+  height: 40px;
+  background: transparent;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 100%;
+  padding: 0 15px;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn-book-call:hover {
+  border-color: #FFFFFF;
+  /* background: rgba(255, 255, 255, 0.08); */
+  background: var(--Azure, #2563EB);
+  transform: translateY(-2px);
+}
+
+.btn-arrow {
+  font-size: 15px;
+}
+
+/* Bottom Note (340px x 22px) */
+.bottom-cta-note {
+  width: 100%;
+  max-width: 340px;
+  min-height: 22px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  color: var(--text-muted, #80838D);
+  text-align: center;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .bottom-cta-container {
+    padding: 50px 24px;
+  }
+
+  .bottom-cta-title {
+    font-size: 28px;
+  }
+
+  .bottom-cta-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-talk-us,
+  .btn-book-call {
+    width: 100%;
+    justify-content: center;
+  }
+}

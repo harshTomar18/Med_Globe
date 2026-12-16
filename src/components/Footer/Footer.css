@@ -1,0 +1,236 @@
+.footer-section {
+  width: 100%;
+  background: #020617;
+  color: #FFFFFF;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  box-sizing: border-box;
+  overflow: hidden;
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-globe-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 75%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.footer-globe-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 6, 23, 0.72) 0%,
+    rgba(3, 14, 38, 0.56) 50%,
+    rgba(2, 6, 23, 0.88) 100%
+  );
+}
+
+.footer-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 64px 100px 52px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.footer-main-content {
+  width: 100%;
+  max-width: 1240px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-medglobe-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr 0.85fr 0.85fr;
+  gap: 48px;
+  width: 100%;
+  align-items: start;
+}
+
+.footer-brand-col {
+  gap: 20px;
+}
+
+.footer-medglobe-logo-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  padding: 0;
+  width: fit-content;
+}
+
+.footer-medglobe-wordmark {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.medglobe-title-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1E3A8A;
+  letter-spacing: -0.02em;
+}
+
+.medglobe-accent {
+  color: #0284C7;
+}
+
+.medglobe-title-sub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  font-style: italic;
+}
+
+.footer-brand-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(248, 250, 252, 0.82);
+  max-width: 340px;
+  margin: 0;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.footer-col-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.footer-link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-link-list li a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: rgba(241, 245, 249, 0.85);
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.footer-link-list li a:hover {
+  color: #38BDF8;
+  transform: translateX(2px);
+}
+
+.footer-chevron {
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.footer-directions-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 12px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-directions-btn:hover {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: #38BDF8;
+}
+
+.footer-contact-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-meta-link {
+  font-size: 13px;
+  color: rgba(226, 232, 240, 0.72);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-meta-link:hover {
+  color: #FFFFFF;
+}
+
+/* Bottom Copyright Bar */
+.footer-copyright-bar {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background: rgba(2, 6, 23, 0.88);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px 24px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.copyright-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(226, 232, 240, 0.65);
+  margin: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .footer-container {
+    padding: 48px 32px 40px;
+  }
+
+  .footer-medglobe-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-container {
+    padding: 40px 20px 32px;
+  }
+
+  .footer-medglobe-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
