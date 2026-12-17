@@ -1,5 +1,4 @@
 import React from 'react';
-import heroSectionImg from '../../assets/newheroimage.png';
 import './Hero.css';
 
 const GLOBE_VIDEO_URL =
@@ -104,7 +103,7 @@ export default function Hero() {
         <div className="hero-right-graphic-wrapper">
           <div className="hero-image-frame">
             <img
-              src={heroSectionImg}
+              src="/banner (3) (1).png"
               alt="Med Globe Healthcare Solutions Medical Billing"
               className="hero-section-img"
             />
