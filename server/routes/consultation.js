@@ -5,6 +5,7 @@ import fs from 'fs';
 import { fileURLToPath } from 'url';
 import Consultation from '../models/Consultation.js';
 import { addFallbackConsultation } from '../utils/fallbackStore.js';
+import { sendEnquiryNotification } from '../utils/mailer.js';
 
 const router = express.Router();
 const __filename = fileURLToPath(import.meta.url);
@@ -66,6 +67,9 @@ router.post('/consultations', upload.single('attachment'), async (req, res) => {
 
     try {
       const record = await Consultation.create(payload);
+      sendEnquiryNotification(payload, req.file).catch((mailErr) => {
+        console.error('[MedGlobe API] SMTP email notification failed:', mailErr.message);
+      });
       return res.status(201).json({
         success: true,
         message: 'Appointment request submitted successfully.',
@@ -74,6 +78,9 @@ router.post('/consultations', upload.single('attachment'), async (req, res) => {
     } catch (dbErr) {
       console.error('[MedGlobe API] MongoDB save failed, storing in fallback:', dbErr.message);
       const fallbackRecord = addFallbackConsultation(payload);
+      sendEnquiryNotification(payload, req.file).catch((mailErr) => {
+        console.error('[MedGlobe API] SMTP email notification failed:', mailErr.message);
+      });
       return res.status(201).json({
         success: true,
         fallback: true,
