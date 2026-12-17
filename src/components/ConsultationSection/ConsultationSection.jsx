@@ -166,18 +166,6 @@ export default function ConsultationSection() {
         <div className="consultation-sidebar">
           {/* Quick Contact Links */}
           <div className="sidebar-quick-links">
-            <a href="tel:+918130405907" className="quick-link-pill">
-              <svg className="link-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-              <span>Book A Call</span>
-            </a>
-            <a href="https://wa.me/918130405907" className="quick-link-pill" target="_blank" rel="noreferrer">
-              <svg className="link-svg-icon whatsapp-svg" width="15" height="15" viewBox="0 0 24 24" fill="#25D366">
-                <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.333 4.993L2 22l5.233-1.337a9.96 9.96 0 0 0 4.779 1.217h.004c5.506 0 9.989-4.478 9.99-9.985A9.986 9.986 0 0 0 12.012 2zm5.835 14.156c-.244.685-1.42 1.306-1.956 1.365-.505.056-1.157.08-1.859-.143a15.7 15.7 0 0 1-4.221-2.126 16.29 16.29 0 0 1-3.136-3.882c-.419-.699-.044-1.077.305-1.425.314-.314.685-.815 1.026-1.22.34-.405.453-.699.68-.1.227-.405 1.493-2.15 1.833-2.639.34-.488.68-.405 1.026-.405s.699.034 1.026.034c.34 0 .816-.128 1.25.908.435 1.036 1.492 3.638 1.628 3.91.136.272.227.59.045.952-.181.363-.272.59-.544.908-.272.318-.571.71-.816.953-.272.272-.556.568-.238 1.114.318.545 1.411 2.327 3.033 3.77 2.083 1.852 3.842 2.427 4.387 2.699.545.272.863.227 1.181-.136.318-.363 1.363-1.59 1.726-2.136.363-.545.726-.454 1.226-.272.5.182 3.18 1.5 3.725 1.772.545.272.909.409 1.045.636.136.227.136 1.318-.108 2.003z" />
-              </svg>
-              <span>WhatsApp</span>
-            </a>
             <a href="mailto:info@medglobehcs.com" className="quick-link-pill">
               <svg className="link-svg-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -240,9 +228,9 @@ export default function ConsultationSection() {
             <a href="mailto:info@medglobehcs.com" className="sidebar-contact-link">
               info@medglobehcs.com · hr@medglobehcs.com
             </a>
-            <a href="tel:+918130405907" className="sidebar-contact-link">
-              +91-8130405907 · Vaishali, Sector 1, Ghaziabad
-            </a>
+            <span className="sidebar-contact-link">
+              Vaishali, Sector 1, Ghaziabad
+            </span>
           </div>
         </div>
 

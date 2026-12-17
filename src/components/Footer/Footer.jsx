@@ -104,8 +104,8 @@ export default function Footer() {
                 <a href="mailto:info@medglobehcs.com" className="footer-meta-link">
                   info@medglobehcs.com
                 </a>
-                <a href="tel:+918130405907" className="footer-meta-link">
-                  +91-8130405907
+                <a href="mailto:hr@medglobehcs.com" className="footer-meta-link">
+                  hr@medglobehcs.com
                 </a>
               </div>
             </div>

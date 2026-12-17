@@ -49,7 +49,6 @@ const FOOTER_COLUMNS = [
     links: [
       { label: 'info@medglobehcs.com', href: 'mailto:info@medglobehcs.com' },
       { label: 'hr@medglobehcs.com', href: 'mailto:hr@medglobehcs.com' },
-      { label: '+91-8130405907', href: 'tel:+918130405907' },
       { label: 'Ghaziabad, India (HQ)', href: '/' },
     ],
   },

@@ -35,7 +35,7 @@ export default function FaqSection() {
     {
       question: 'How can our practice request a free billing audit or appointment?',
       answer:
-        'You can book an appointment directly using our consultation form below or reach out to our team at info@medglobehcs.com or +91-8130405907.',
+        'You can book an appointment directly using our consultation form below or reach out to our team at info@medglobehcs.com.',
     },
   ];
 

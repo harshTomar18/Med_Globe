@@ -48,9 +48,9 @@ export default function ContactPage() {
         </div>
 
         <div className="contact-info-card">
-          <h3>Phone Support</h3>
-          <a href="tel:+918130405907">+91-8130405907</a>
+          <h3>Support Hours</h3>
           <p>Mon – Sat · Dedicated RCM Support</p>
+          <a href="mailto:info@medglobehcs.com">info@medglobehcs.com</a>
         </div>
       </section>
 

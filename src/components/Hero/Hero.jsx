@@ -6,7 +6,7 @@ const GLOBE_VIDEO_URL =
 
 export default function Hero() {
   const tickerItems = [
-    'HIPAA COMPLIANT RCM',
+   
     '98%+ CLEAN CLAIM RATE',
     'ICD-10 & CPT CERTIFIED CODERS',
     '24-48 HR CLAIM SUBMISSION',

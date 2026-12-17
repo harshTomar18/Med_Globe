@@ -575,6 +575,11 @@
     text-align: center;
   }
 
+  .hero-cta-buttons-wrapper {
+    justify-content: center;
+    width: 100%;
+  }
+
   .hero-main-headline,
   .headline-highlight-span {
     font-size: 44px;
@@ -597,13 +602,25 @@
 
   .hero-right-graphic-wrapper {
     width: 100%;
-    max-width: 100%;
+    max-width: 640px;
+    justify-content: center;
+    align-self: center;
+  }
+
+  .hero-image-frame {
+    justify-content: center;
+  }
+
+  .hero-section-img {
+    max-height: 440px;
+    object-position: bottom center;
   }
 }
 
 @media (max-width: 768px) {
   .hero-main-container {
-    padding: 0 16px 36px 16px;
+    padding: 0 16px 0 16px;
+    gap: 20px;
   }
 
   .hero-rating-pill-badge {
@@ -620,16 +637,20 @@
   .hero-main-headline,
   .headline-highlight-span {
     font-size: 36px;
+    line-height: 1.12;
   }
 
   .hero-description-text {
-    font-size: 16px;
-    line-height: 150%;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  .hero-section-img {
+    max-height: 360px;
   }
 }
 
 @media (max-width: 480px) {
-
   .hero-main-headline,
   .headline-highlight-span {
     font-size: 30px;
@@ -642,9 +663,18 @@
     gap: 12px;
   }
 
+  .btn-talk-wrapper,
+  .btn-book-wrapper {
+    width: 100%;
+  }
+
   .hero-btn-talk,
   .hero-btn-book {
     width: 100%;
     justify-content: space-between;
+  }
+
+  .hero-section-img {
+    max-height: 290px;
   }
 }
