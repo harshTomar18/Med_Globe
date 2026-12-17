@@ -103,7 +103,7 @@ export default function Hero() {
         <div className="hero-right-graphic-wrapper">
           <div className="hero-image-frame">
             <img
-              src="/banner (3) (1).png"
+              src="/banner (3).png"
               alt="Med Globe Healthcare Solutions Medical Billing"
               className="hero-section-img"
             />

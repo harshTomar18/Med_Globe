@@ -36,10 +36,7 @@ export default function TestimonialsSection() {
               What healthcare practices say about working with us
             </h2>
           </div>
-          <p className="testimonials-subtext">
-            Feedback from clinic administrators and physicians who rely on our billing,
-            coding, and AR teams every day.
-          </p>
+        
         </div>
 
         <div className="testimonials-grid">
